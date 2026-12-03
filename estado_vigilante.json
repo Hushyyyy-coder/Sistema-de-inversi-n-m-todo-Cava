@@ -1,11 +1,12 @@
 {
   "avisado": {
-    "S&P 500-soporte-7362.54": true,
+    "S&P 500-soporte-7365.08": true,
     "EuroStoxx 50-soporte-6187.56": true,
-    "Bitcoin-perforado-59591.56": true,
     "Microsoft-perforado-478.26": true,
     "Alphabet-perforado-295.48": true,
-    "Monster MNST-soporte-43.56": true,
+    "Meta-soporte-627.25": true,
+    "Semis global (sigue SOXX, compra SEMI/SEC0)-soporte-147.23": true,
+    "Monster MNST-soporte-43.57": true,
     "Alimentacion (sigue PBJ, compra IUCS)-soporte-46.75": true
   },
   "liq_cls": "con"
