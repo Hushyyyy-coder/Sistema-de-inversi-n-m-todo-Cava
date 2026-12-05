@@ -1,14 +1,12 @@
 {
   "avisado": {
-    "S&P 500-soporte-7365.08": true,
+    "S&P 500-soporte-7275.89": true,
+    "S&P 500-perforado-7367.26": true,
     "EuroStoxx 50-soporte-6187.56": true,
-    "Ethereum-soporte-1518.54": true,
-    "Microsoft-perforado-478.26": true,
+    "Microsoft-soporte-447.12": true,
     "Alphabet-perforado-295.48": true,
-    "Meta-soporte-627.25": true,
-    "Semis global (sigue SOXX, compra SEMI/SEC0)-soporte-147.23": true,
-    "Monster MNST-soporte-43.57": true,
-    "Alimentacion (sigue PBJ, compra IUCS)-soporte-46.75": true
+    "Amazon-soporte-247.47": true,
+    "Meta-perforado-627.15": true
   },
   "liq_cls": "con"
 }
