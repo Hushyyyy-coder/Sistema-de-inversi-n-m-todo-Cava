@@ -506,3 +506,7 @@ fecha,hora,modo,activo,tipo_senal,precio,nivel,stop,barrida,detalle
 2026-12-05,03:43,vigilante,Microsoft,cerca de soporte,450.0,447.12,440.41,False,media 200 sesiones
 2026-12-05,03:43,vigilante,Amazon,cerca de soporte,254.52,247.47,243.76,True,media 200 sesiones
 2026-12-05,03:43,vigilante,Meta,soporte perforado,625.7,627.15,,,media 200 sesiones
+2026-12-08,07:48,vigilante,S&P 500,soporte perforado,7222.54,7275.89,,,minimo repetido
+2026-12-08,07:48,vigilante,Microsoft,cerca de soporte,458.57,449.33,442.59,True,origen del ultimo tramo
+2026-12-08,07:48,vigilante,Microsoft,soporte perforado,458.57,478.26,,,minimo repetido
+2026-12-08,07:48,vigilante,Tesla,soporte perforado,368.12,370.82,,,minimo repetido

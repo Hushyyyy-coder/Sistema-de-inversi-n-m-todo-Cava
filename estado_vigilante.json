@@ -1,12 +1,11 @@
 {
   "avisado": {
-    "S&P 500-soporte-7275.89": true,
-    "S&P 500-perforado-7367.26": true,
+    "S&P 500-perforado-7275.89": true,
     "EuroStoxx 50-soporte-6187.56": true,
-    "Microsoft-soporte-447.12": true,
+    "Microsoft-soporte-449.33": true,
+    "Microsoft-perforado-478.26": true,
     "Alphabet-perforado-295.48": true,
-    "Amazon-soporte-247.47": true,
-    "Meta-perforado-627.15": true
+    "Tesla-perforado-370.82": true
   },
   "liq_cls": "con"
 }
