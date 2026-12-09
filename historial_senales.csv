@@ -510,3 +510,9 @@ fecha,hora,modo,activo,tipo_senal,precio,nivel,stop,barrida,detalle
 2026-12-08,07:48,vigilante,Microsoft,cerca de soporte,458.57,449.33,442.59,True,origen del ultimo tramo
 2026-12-08,07:48,vigilante,Microsoft,soporte perforado,458.57,478.26,,,minimo repetido
 2026-12-08,07:48,vigilante,Tesla,soporte perforado,368.12,370.82,,,minimo repetido
+2026-12-09,06:55,vigilante,Nasdaq 100,cerca de soporte,26691.38,26606.43,26207.33,True,origen del ultimo tramo
+2026-12-09,06:55,vigilante,EuroStoxx 50,cerca de soporte,6173.87,6021.09,5930.77,True,origen del ultimo tramo
+2026-12-09,06:55,vigilante,EuroStoxx 50,soporte perforado,6173.87,6187.56,,,minimo repetido
+2026-12-09,06:55,vigilante,Microsoft,cerca de soporte,476.88,475.0,467.88,True,origen del ultimo tramo
+2026-12-09,06:55,vigilante,Alphabet,cerca de soporte,284.55,276.92,272.77,True,origen del ultimo tramo
+2026-12-09,06:55,vigilante,"Inmobiliario (sigue VNQ, compra XRES)",cerca de soporte,95.93,93.3,91.9,True,minimo repetido
