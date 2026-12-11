@@ -1,14 +1,16 @@
 {
   "avisado": {
     "S&P 500-perforado-7275.89": true,
-    "EuroStoxx 50-soporte-6021.09": true,
-    "EuroStoxx 50-perforado-6187.56": true,
+    "EuroStoxx 50-soporte-5891.67": true,
+    "EuroStoxx 50-perforado-6132.11": true,
     "Ethereum-perforado-1518.54": true,
-    "Microsoft-soporte-448.23": true,
-    "Microsoft-perforado-478.26": true,
-    "Alphabet-soporte-276.92": true,
-    "Alphabet-perforado-295.48": true,
+    "Microsoft-perforado-448.44": true,
+    "Alphabet-perforado-273.24": true,
+    "Amazon-soporte-248.41": true,
     "Tesla-soporte-342.99": true,
+    "Inmobiliario (sigue VNQ, compra XRES)-soporte-93.3": true,
+    "Inmobiliario (sigue VNQ, compra XRES)-perforado-95.07": true,
+    "Monster MNST-perforado-43.62": true,
     "Alimentacion (sigue PBJ, compra IUCS)-perforado-46.75": true
   },
   "liq_cls": "con"
