@@ -550,3 +550,5 @@ fecha,hora,modo,activo,tipo_senal,precio,nivel,stop,barrida,detalle
 2026-12-17,02:39,vigilante,Amazon,cerca de soporte,250.29,249.27,245.53,True,media 200 sesiones
 2026-12-17,02:39,vigilante,"Inmobiliario (sigue VNQ, compra XRES)",soporte perforado,94.84,95.06,,,media 200 sesiones
 2026-12-17,02:39,vigilante,"Alimentacion (sigue PBJ, compra IUCS)",cerca de soporte,44.8,44.62,43.95,False,origen del ultimo tramo
+2026-12-18,01:37,vigilante,Oro (futuro),cerca de soporte,3725.4,3721.8,3665.97,True,origen del ultimo tramo
+2026-12-18,01:37,vigilante,Tesla,soporte perforado,363.56,379.28,,,media 200 sesiones
