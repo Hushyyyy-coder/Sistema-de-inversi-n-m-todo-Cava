@@ -552,3 +552,14 @@ fecha,hora,modo,activo,tipo_senal,precio,nivel,stop,barrida,detalle
 2026-12-17,02:39,vigilante,"Alimentacion (sigue PBJ, compra IUCS)",cerca de soporte,44.8,44.62,43.95,False,origen del ultimo tramo
 2026-12-18,01:37,vigilante,Oro (futuro),cerca de soporte,3725.4,3721.8,3665.97,True,origen del ultimo tramo
 2026-12-18,01:37,vigilante,Tesla,soporte perforado,363.56,379.28,,,media 200 sesiones
+2026-12-19,01:28,vigilante,S&P 500,cerca de soporte,7301.33,7275.89,7166.75,True,minimo repetido
+2026-12-19,01:28,vigilante,EuroStoxx 50,cerca de soporte,6051.28,6021.09,5930.77,True,origen del ultimo tramo
+2026-12-19,01:28,vigilante,EuroStoxx 50,soporte perforado,6051.28,6135.78,,,media 200 sesiones
+2026-12-19,01:28,vigilante,Oro (futuro),cerca de soporte,3675.1,3620.6,3566.29,True,origen del ultimo tramo
+2026-12-19,01:28,vigilante,Ethereum,cerca de soporte,1548.8,1538.6,1515.52,True,origen del ultimo tramo
+2026-12-19,01:28,vigilante,Microsoft,soporte perforado,439.2,449.19,,,media 200 sesiones
+2026-12-19,01:28,vigilante,Alphabet,cerca de soporte,279.92,276.92,272.77,True,origen del ultimo tramo
+2026-12-19,01:28,vigilante,Meta,cerca de soporte,703.8,686.79,676.49,True,minimo repetido
+2026-12-19,01:28,vigilante,Tesla,soporte perforado,376.03,379.13,,,media 200 sesiones
+2026-12-19,01:28,vigilante,"Uranio (sigue URA, compra URNU)",cerca de soporte,30.09,29.23,28.79,True,origen del ultimo tramo
+2026-12-19,01:28,vigilante,Monster MNST,cerca de soporte,43.81,43.68,43.03,True,media 200 sesiones
