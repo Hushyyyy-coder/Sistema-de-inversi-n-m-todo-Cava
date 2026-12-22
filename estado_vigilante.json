@@ -1,18 +1,12 @@
 {
   "avisado": {
-    "S&P 500-soporte-7275.89": true,
-    "EuroStoxx 50-soporte-6021.09": true,
-    "EuroStoxx 50-perforado-6135.78": true,
-    "Oro (futuro)-soporte-3620.6": true,
-    "Ethereum-soporte-1538.6": true,
-    "Apple-soporte-325.57": true,
-    "Microsoft-perforado-449.19": true,
-    "Alphabet-soporte-276.92": true,
-    "Meta-soporte-686.79": true,
-    "Tesla-perforado-379.13": true,
-    "Uranio (sigue URA, compra URNU)-soporte-29.23": true,
+    "EuroStoxx 50-soporte-6140.16": true,
+    "EuroStoxx 50-perforado-6187.56": true,
+    "Plata (futuro)-soporte-40.93": true,
+    "Ethereum-perforado-1518.54": true,
+    "Tesla-soporte-385.15": true,
     "Inmobiliario (sigue VNQ, compra XRES)-soporte-93.3": true,
-    "Monster MNST-soporte-43.68": true,
+    "Monster MNST-perforado-43.74": true,
     "Alimentacion (sigue PBJ, compra IUCS)-perforado-46.75": true
   },
   "liq_cls": "con"
