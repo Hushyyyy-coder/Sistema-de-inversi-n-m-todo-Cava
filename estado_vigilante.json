@@ -1,13 +1,9 @@
 {
   "avisado": {
-    "EuroStoxx 50-soporte-6140.16": true,
-    "EuroStoxx 50-perforado-6187.56": true,
-    "Plata (futuro)-soporte-40.93": true,
-    "Ethereum-perforado-1518.54": true,
-    "Tesla-soporte-385.15": true,
-    "Inmobiliario (sigue VNQ, compra XRES)-soporte-93.3": true,
-    "Monster MNST-perforado-43.74": true,
-    "Alimentacion (sigue PBJ, compra IUCS)-perforado-46.75": true
+    "EuroStoxx 50-soporte-6187.56": true,
+    "Ethereum-soporte-1518.54": true,
+    "Microsoft-soporte-450.16": true,
+    "Tesla-soporte-385.15": true
   },
   "liq_cls": "con"
 }
