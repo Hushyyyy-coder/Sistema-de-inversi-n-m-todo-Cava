@@ -1,8 +1,7 @@
 {
   "avisado": {
+    "S&P 500-soporte-7391.33": true,
     "EuroStoxx 50-soporte-6187.56": true,
-    "Ethereum-soporte-1518.54": true,
-    "Microsoft-soporte-450.16": true,
     "Tesla-soporte-385.15": true
   },
   "liq_cls": "con"

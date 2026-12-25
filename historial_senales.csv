@@ -572,3 +572,4 @@ fecha,hora,modo,activo,tipo_senal,precio,nivel,stop,barrida,detalle
 2026-12-24,02:50,vigilante,EuroStoxx 50,cerca de soporte,6241.5,6187.56,6094.75,True,minimo repetido
 2026-12-24,02:50,vigilante,Ethereum,cerca de soporte,1533.21,1518.54,1495.76,True,minimo repetido
 2026-12-24,02:50,vigilante,Microsoft,cerca de soporte,460.21,450.16,443.41,True,media 200 sesiones
+2026-12-25,02:41,vigilante,S&P 500,cerca de soporte,7430.93,7391.33,7280.46,True,media 200 sesiones
