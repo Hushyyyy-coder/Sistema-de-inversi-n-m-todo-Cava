@@ -1,9 +1,11 @@
 {
   "avisado": {
-    "S&P 500-soporte-7395.06": true,
+    "S&P 500-perforado-7398.87": true,
     "EuroStoxx 50-soporte-6187.56": true,
-    "Microsoft-soporte-450.78": true,
-    "Tesla-soporte-385.15": true
+    "Ethereum-soporte-1518.54": true,
+    "Microsoft-soporte-451.11": true,
+    "Tesla-perforado-385.15": true,
+    "Inmobiliario (sigue VNQ, compra XRES)-soporte-95.19": true
   },
   "liq_cls": "con"
 }
