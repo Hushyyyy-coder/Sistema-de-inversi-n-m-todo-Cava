@@ -1,12 +1,14 @@
 {
   "avisado": {
-    "S&P 500-perforado-7402.03": true,
+    "S&P 500-perforado-7275.89": true,
     "EuroStoxx 50-soporte-6187.56": true,
-    "Microsoft-soporte-451.42": true,
+    "Alphabet-soporte-273.24": true,
     "Meta-soporte-686.79": true,
     "Tesla-soporte-385.15": true,
-    "Inmobiliario (sigue VNQ, compra XRES)-soporte-93.3": true,
-    "Monster MNST-soporte-43.92": true
+    "Inmobiliario (sigue VNQ, compra XRES)-soporte-93.43": true,
+    "Inmobiliario (sigue VNQ, compra XRES)-perforado-95.21": true,
+    "Monster MNST-perforado-43.94": true,
+    "Biotecnologia XBI-soporte-147.78": true
   },
   "liq_cls": "con"
 }
