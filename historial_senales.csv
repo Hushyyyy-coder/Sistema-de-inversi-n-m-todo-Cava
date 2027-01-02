@@ -592,3 +592,4 @@ fecha,hora,modo,activo,tipo_senal,precio,nivel,stop,barrida,detalle
 2027-01-01,02:59,vigilante,"Inmobiliario (sigue VNQ, compra XRES)",soporte perforado,94.81,95.21,,,media 200 sesiones
 2027-01-01,02:59,vigilante,Monster MNST,soporte perforado,43.85,43.94,,,media 200 sesiones
 2027-01-01,02:59,vigilante,Biotecnologia XBI,cerca de soporte,152.01,147.78,145.57,True,media 200 sesiones
+2027-01-02,02:48,vigilante,Ethereum,cerca de soporte,1546.53,1518.54,1495.76,True,minimo repetido
